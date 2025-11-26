@@ -1,0 +1,1 @@
+/opt/intel/oneapi/compiler/2025.3/bin/icpx -O3 -DNDEBUG -fsycl CMakeFiles/sycl_slm_mixed.dir/matmul_mixed_bench.cpp.o -o sycl_slm_mixed  libmatmul_kernels.a 

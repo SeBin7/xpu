@@ -1,0 +1,2 @@
+/usr/bin/ar qc libmatmul_kernels.a CMakeFiles/matmul_kernels.dir/gemm_kernels.cpp.o
+/usr/bin/ranlib libmatmul_kernels.a
