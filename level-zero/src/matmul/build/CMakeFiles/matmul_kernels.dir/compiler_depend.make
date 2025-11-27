@@ -534,6 +534,7 @@ CMakeFiles/matmul_kernels.dir/gemm_kernels.cpp.o: /home/sse/workspace/xpu/level-
   /usr/include/c++/13/cctype \
   /usr/include/c++/13/cerrno \
   /usr/include/c++/13/cfenv \
+  /usr/include/c++/13/chrono \
   /usr/include/c++/13/climits \
   /usr/include/c++/13/clocale \
   /usr/include/c++/13/codecvt \
@@ -1433,6 +1434,8 @@ CMakeFiles/matmul_kernels.dir/gemm_kernels.cpp.o: /home/sse/workspace/xpu/level-
 /usr/include/x86_64-linux-gnu/sys/select.h:
 
 /opt/intel/oneapi/compiler/2025.3/include/sycl/sycl_span.hpp:
+
+/usr/include/c++/13/chrono:
 
 /opt/intel/oneapi/compiler/2025.3/include/sycl/usm/usm_enums.hpp:
 
