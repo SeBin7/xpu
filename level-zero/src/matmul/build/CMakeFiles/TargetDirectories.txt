@@ -1,0 +1,4 @@
+/home/sse/workspace/xpu/level-zero/src/matmul/build/CMakeFiles/matmul_kernels.dir
+/home/sse/workspace/xpu/level-zero/src/matmul/build/CMakeFiles/sycl_slm_matmul.dir
+/home/sse/workspace/xpu/level-zero/src/matmul/build/CMakeFiles/edit_cache.dir
+/home/sse/workspace/xpu/level-zero/src/matmul/build/CMakeFiles/rebuild_cache.dir
